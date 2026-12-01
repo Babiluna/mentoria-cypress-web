@@ -20,7 +20,8 @@ telas.forEach((tela) => {
 
             //como o /login está na base url, não preciso colocar todo o 
             //o endereço, é só colocar o /login que ele já entende que é o endereço completo,
-            //pois o endereço completo já esta na baseurl do config. O beforeEach é para acessar a página de login antes de cada teste
+            //pois o endereço completo já esta na baseurl do config. O beforeEach é para acessar 
+            // a página de login antes de cada teste
             //assim não é necessário colocar o cy.visit('/login') em cada teste.
         });
 

@@ -12,7 +12,7 @@ describe('Comandos Básicos', () => {
       cy.get("#user");
 
 
-      //find() - encontra um elemento dentro de outro elemento 
+      //find() - encontrar um elemento dentro de outro elemento 
       //diminui a chance de encontrar mais de um elemento como get()
       cy.get(".mc-form").find(".form-control");
 
