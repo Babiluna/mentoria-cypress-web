@@ -13,7 +13,6 @@ describe(`Cadastro de usuário`, () => {
         cadastrar();
         validarCadastroSucesso();
 
-
     });
 
     it(`Cadastro de usuário com e-mail inválido`, () => {
@@ -23,8 +22,6 @@ describe(`Cadastro de usuário`, () => {
         preencheSenha('123456');
         cadastrar();
         validarCadastroSucesso();
-
-
 
     });
 
@@ -36,6 +33,7 @@ describe(`Cadastro de usuário`, () => {
         cadastrar();
         validarCadastroSucesso();
 
-
     });
+
+    
 });
